@@ -47,6 +47,8 @@ docs/            Architecture & RSS distribution notes
 | `55-revold-feed-allow-index.php` | Allow indexing of content feeds for News discovery |
 | `56-revold-websub-hub.php` | WebSub hub `<atom:link>` + publish ping |
 | `57-revold-iheartrss-badge.php` | Homepage link-back for iHeartRSS listing |
+| `58-revold-gn-discovery-magnet.php` | Google News auto-discovery: site name, favicon, NewsArticle enrich |
+| `59-revold-gn-magnet-hardening.php` | Organization sameAs + homepage news discovery links |
 
 Copy into `wp-content/mu-plugins/` on a WordPress install that already uses Yoast (or equivalent) for primary SEO.
 
