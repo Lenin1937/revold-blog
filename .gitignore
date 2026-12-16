@@ -1,0 +1,31 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+auth.json
+private_secrets/
+**/wp-config.php
+
+# Local / ops (never public)
+CONNECTIONS/
+proxy-*.txt
+*.log
+*_OUT.txt
+WP_LOG*
+*.sql
+*.sql.gz
+*.dump
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / PHP vendor if added later
+node_modules/
+vendor/

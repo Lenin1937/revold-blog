@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Revold Blog public feeds</title>
+    <dateCreated>Wed, 16 Dec 2026 21:12:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Revold Blog" title="Revold Blog" type="rss"
+      xmlUrl="https://blog.revold.us/feed/"
+      htmlUrl="https://blog.revold.us/" />
+    <outline text="Revold Blog — Google News feed" title="Revold Blog GN"
+      type="rss" xmlUrl="https://blog.revold.us/feed/gn/"
+      htmlUrl="https://blog.revold.us/" />
+    <outline text="Finance" type="rss"
+      xmlUrl="https://blog.revold.us/category/finance/feed/"
+      htmlUrl="https://blog.revold.us/category/finance/" />
+    <outline text="US Immigration Project (GN)" type="rss"
+      xmlUrl="https://blog.revold.us/category/us-immigration-project/feed/gn"
+      htmlUrl="https://blog.revold.us/category/us-immigration-project/" />
+    <outline text="Developing &amp; Programming" type="rss"
+      xmlUrl="https://blog.revold.us/category/developing-programming/feed/"
+      htmlUrl="https://blog.revold.us/category/developing-programming/" />
+  </body>
+</opml>
