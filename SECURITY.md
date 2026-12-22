@@ -2,7 +2,7 @@
 
 Publication background: [ABOUT.md](ABOUT.md) · official links: [BACKLINKS.md](BACKLINKS.md) · live site: https://blog.revold.us/
 
-## Reporting
+## Reporting a Vulnerability
 
 Email **alert@revold.us** with a clear description and steps to reproduce. Do not open public issues for active exploitation paths against blog.revold.us.
 
