@@ -30,7 +30,12 @@ GitHub home: [github.com/Lenin1937/revold-blog](https://github.com/Lenin1937/rev
 | Finance | https://blog.revold.us/category/finance/ |
 | Law | https://blog.revold.us/category/us-immigration-project/ |
 
-| Accessibility pages | https://lenin1937.github.io/revold-blog/accessibility.html |
+## Public GitHub pages
+
+| Page | URL |
+|------|-----|
+| About | https://lenin1937.github.io/revold-blog/ |
+| Accessibility | https://lenin1937.github.io/revold-blog/accessibility.html |
 
 ## Network and publisher
 

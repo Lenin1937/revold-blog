@@ -18,7 +18,9 @@
     '<li><a href="index.html">About</a></li>' +
     '<li><a href="craft.html">Craft</a></li>' +
     '<li><a href="product.html">Product</a></li>' +
+    '<li><a href="architecture.html">Architecture</a></li>' +
     '<li><a href="honesty.html">Honesty</a></li>' +
+    '<li><a href="usage.html">Usage</a></li>' +
     '<li><a href="accessibility.html">Accessibility</a></li>' +
     "</ul></div>" +
     "<div><h4>Publication</h4><ul>" +

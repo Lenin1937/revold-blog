@@ -102,6 +102,7 @@ opml/            Public feed subscription bundle
 docs/            Architecture and RSS distribution notes
 ABOUT.md         About Us, mini history, and navigation
 BACKLINKS.md     Official publication, social, feed, and policy links
+ACCESSIBILITY.md Public accessibility notes
 ```
 
 ### Must-use plugins
