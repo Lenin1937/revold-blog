@@ -79,6 +79,7 @@ Use only these as official REVOLD Blog presence:
 - Site: https://blog.revold.us/
 - About: https://blog.revold.us/about/
 - GitHub: https://github.com/Lenin1937/revold-blog
+- GitHub Pages: https://lenin1937.github.io/revold-blog/
 - Telegram: https://t.me/revold_blog
 - X / Blog: https://x.com/revold_blog
 - X / Product: https://x.com/RevoldAiApp

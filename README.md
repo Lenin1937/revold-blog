@@ -17,7 +17,8 @@ This GitHub repository is the public engineering and brand home for that site. I
 | | |
 |---|---|
 | **Read the blog** | https://blog.revold.us/ |
-| **About Us** | [ABOUT.md](ABOUT.md) · [blog.revold.us/about](https://blog.revold.us/about/) |
+| **GitHub Pages** | https://lenin1937.github.io/revold-blog/ |
+| **About Us** | [ABOUT.md](ABOUT.md) · [blog.revold.us/about](https://blog.revold.us/about/) · [Pages About](https://lenin1937.github.io/revold-blog/) |
 | **Official backlinks** | [BACKLINKS.md](BACKLINKS.md) · [Press Kit](https://blog.revold.us/press-kit/) |
 | **Press / corrections** | [Press Kit](https://blog.revold.us/press-kit/) · `alert@revold.us` |
 | **Main RSS** | https://blog.revold.us/feed/ |
@@ -45,11 +46,12 @@ A longer history, desk map, and official-channel list live in [ABOUT.md](ABOUT.m
 ## Start here
 
 1. Read the live site: [blog.revold.us](https://blog.revold.us/)
-2. Learn who publishes it: [About](https://blog.revold.us/about/) and [ABOUT.md](ABOUT.md)
-3. Check a byline: [Masthead](https://blog.revold.us/masthead/)
-4. Open official channels: [BACKLINKS.md](BACKLINKS.md)
-5. Subscribe: [RSS](https://blog.revold.us/feed/) or a reader below
-6. Inspect the public engineering work: [`mu-plugins/`](mu-plugins/) and [`docs/`](docs/)
+2. Open the public About pack: [GitHub Pages](https://lenin1937.github.io/revold-blog/)
+3. Learn who publishes it: [About](https://blog.revold.us/about/) and [ABOUT.md](ABOUT.md)
+4. Check a byline: [Masthead](https://blog.revold.us/masthead/)
+5. Open official channels: [BACKLINKS.md](BACKLINKS.md)
+6. Subscribe: [RSS](https://blog.revold.us/feed/) or a reader below
+7. Inspect the public engineering work: [`mu-plugins/`](mu-plugins/) and [`docs/`](docs/)
 
 ## Official backlinks
 
@@ -68,6 +70,7 @@ These are the official REVOLD Blog destinations. Lookalike domains and scrapers 
 - [REVOLD App](https://revold.app/) — product surface
 - [AIR RISE INC](https://airriseinc.com/) — publishing entity
 - [GitHub repository](https://github.com/Lenin1937/revold-blog) — this project
+- [GitHub Pages](https://lenin1937.github.io/revold-blog/) — public About docs
 
 ### Social
 

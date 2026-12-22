@@ -40,6 +40,7 @@ Readers / News aggregators
 | GN feed | https://blog.revold.us/feed/gn/ |
 | llms.txt | https://blog.revold.us/llms.txt |
 | GitHub | https://github.com/Lenin1937/revold-blog |
+| GitHub Pages | https://lenin1937.github.io/revold-blog/ |
 | REVOLD Club | https://revold.us/ |
 | Publisher | https://airriseinc.com/ |
 | RSSAmp listing | https://rssamp.com/blog-revold-us-2 |
