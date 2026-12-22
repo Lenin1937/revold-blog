@@ -1,6 +1,8 @@
 # Contributing
 
-This repo is a **public mirror of selected engineering artifacts** for REVOLD Blog.
+This repo is a **public mirror of selected engineering artifacts** for [REVOLD Blog](https://blog.revold.us/).
+
+Publication background and official links: [ABOUT.md](ABOUT.md) · [BACKLINKS.md](BACKLINKS.md) · [Press Kit](https://blog.revold.us/press-kit/).
 
 ## Acceptable PRs
 

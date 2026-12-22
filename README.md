@@ -1,39 +1,104 @@
 <p align="center">
-  <img src="assets/logo/logo-horizontal-800.png" alt="REVOLD Blog" width="420" />
+  <img src="assets/brand/banner-revold-blog.jpg" alt="REVOLD Blog — Technology, AI, Finance, Law" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/brand/logo-revold-r.png" alt="REVOLD Blog logo" width="120" />
 </p>
 
 # REVOLD Blog
 
-**Public engineering showcase** for [blog.revold.us](https://blog.revold.us/) — a WordPress news/editorial site covering finance, coding, immigration, and future tech.
+**REVOLD Blog** is the public editorial publication of the REVOLD project, published by [AIR RISE INC](https://airriseinc.com/). The live site is [blog.revold.us](https://blog.revold.us/): technology, AI, finance, and law explainers for readers who need sources they can check.
 
-This repository publishes **safe, reusable product work**: must-use plugins, feed distribution notes, and brand assets. It deliberately **excludes** credentials, private infrastructure, logs, and anything that could help compromise the live site.
+Founded in **2021**. English-first. **177** published articles. Founder and primary author: [Roman Kravchina](https://blog.revold.us/about-this-author/).
+
+This GitHub repository is the public engineering and brand home for that site. It publishes sanitized WordPress must-use plugins, feed distribution notes, official backlinks, and official marks. Credentials, private infrastructure, logs, and anything that could help compromise the live site stay out of this tree.
 
 | | |
 |---|---|
-| **Site** | https://blog.revold.us/ |
+| **Read the blog** | https://blog.revold.us/ |
+| **About Us** | [ABOUT.md](ABOUT.md) · [blog.revold.us/about](https://blog.revold.us/about/) |
+| **Official backlinks** | [BACKLINKS.md](BACKLINKS.md) · [Press Kit](https://blog.revold.us/press-kit/) |
+| **Press / corrections** | [Press Kit](https://blog.revold.us/press-kit/) · `alert@revold.us` |
 | **Main RSS** | https://blog.revold.us/feed/ |
 | **Google News feed** | https://blog.revold.us/feed/gn/ |
 | **OPML** | [`opml/revold-blog-public.opml`](opml/revold-blog-public.opml) |
-| **Org** | [AIR RISE INC](https://airriseinc.com/) · REVOLD network |
+| **Publisher** | [AIR RISE INC](https://airriseinc.com/) |
 
-## Product
+## About Us
 
-REVOLD Blog is an English-first editorial publication with:
+REVOLD Blog was founded in **2021** for readers who already build, trade, or ship, and who need well-sourced explainers instead of hype. Articles are written or reviewed against primary sources and reputable references.
 
-- Category and Google News–oriented RSS/Atom feeds  
-- Schema.org Article / NewsArticle hygiene (single graph, coherent dates)  
-- WebSub (PubSubHubbub) hub links + publish pings for near-real-time aggregator updates  
-- Feed discoverability fixes (`index,follow` on content feeds; comment feeds stay noindex)  
-- Soft authorship URL redirects and Internal Link Juicer disabled on the public frontend  
-- Reciprocal directory consent link for iHeartRSS  
+The founder and primary author is [Roman Kravchina](https://blog.revold.us/about-this-author/), a machine learning developer, data scientist, and blockchain analyst based in New York. Named staff bylines are listed on the [Masthead](https://blog.revold.us/masthead/).
+
+A longer history, desk map, and official-channel list live in [ABOUT.md](ABOUT.md). The full official directory lives in [BACKLINKS.md](BACKLINKS.md).
+
+## What we publish
+
+| Desk | Description | Open |
+|------|-------------|------|
+| **Technology** | Practical engineering notes: Linux, Docker, Proxmox, self-hosting, and applied workflows | [Developing & Programming](https://blog.revold.us/category/developing-programming/) |
+| **AI** | Local AI stacks, automation, and tools a reader can actually run | [AI stack hub](https://blog.revold.us/hub/ai-stack/) |
+| **Finance** | Markets, banking, crypto, stablecoins, and U.S. economy notes | [Finance](https://blog.revold.us/category/finance/) |
+| **Law** | U.S. immigration process explainers. Not a substitute for licensed legal advice | [US Immigration Project](https://blog.revold.us/category/us-immigration-project/) |
+
+## Start here
+
+1. Read the live site: [blog.revold.us](https://blog.revold.us/)
+2. Learn who publishes it: [About](https://blog.revold.us/about/) and [ABOUT.md](ABOUT.md)
+3. Check a byline: [Masthead](https://blog.revold.us/masthead/)
+4. Open official channels: [BACKLINKS.md](BACKLINKS.md)
+5. Subscribe: [RSS](https://blog.revold.us/feed/) or a reader below
+6. Inspect the public engineering work: [`mu-plugins/`](mu-plugins/) and [`docs/`](docs/)
+
+## Official backlinks
+
+These are the official REVOLD Blog destinations. Lookalike domains and scrapers are not official. The complete directory is in [BACKLINKS.md](BACKLINKS.md).
+
+### Publication and network
+
+- [REVOLD Blog](https://blog.revold.us/) — editorial home
+- [About REVOLD Blog](https://blog.revold.us/about/) — mission and coverage
+- [About the Author](https://blog.revold.us/about-this-author/) — Roman Kravchina
+- [Masthead](https://blog.revold.us/masthead/) — publisher and named bylines
+- [Press Kit](https://blog.revold.us/press-kit/) — media contacts and brand use
+- [News Center](https://blog.revold.us/news-center/) — desk updates
+- [Topics](https://blog.revold.us/topics/) · [Hubs](https://blog.revold.us/hub/)
+- [REVOLD Club](https://revold.us/) — network hub
+- [REVOLD App](https://revold.app/) — product surface
+- [AIR RISE INC](https://airriseinc.com/) — publishing entity
+- [GitHub repository](https://github.com/Lenin1937/revold-blog) — this project
+
+### Social
+
+- [Telegram](https://t.me/revold_blog)
+- [X / REVOLD Blog](https://x.com/revold_blog)
+- [X / REVOLD AI](https://x.com/RevoldAiApp)
+- [Facebook / AIR RISE INC](https://www.facebook.com/AIRRISEINC)
+- [LinkedIn / Roman Kravchina](https://www.linkedin.com/in/roman-kravchina-07291a1b4/)
+
+### Feeds and listings
+
+- [Main RSS](https://blog.revold.us/feed/)
+- [Google News RSS](https://blog.revold.us/feed/gn/)
+- [Sitemap index](https://blog.revold.us/sitemap_index.xml)
+- [llms.txt](https://blog.revold.us/llms.txt) · [ai.txt](https://blog.revold.us/ai.txt)
+- [Feedly](https://feedly.com/i/subscription/feed/https%3A%2F%2Fblog.revold.us%2Ffeed%2F)
+- [Inoreader](https://www.inoreader.com/feed/https://blog.revold.us/feed/)
+- [NewsBlur](https://newsblur.com/?url=https%3A%2F%2Fblog.revold.us%2Ffeed%2F)
+- [RSSAmp listing](https://rssamp.com/blog-revold-us-2)
+- [iHeartRSS OPML](https://iheartrss.com/subscriptions.opml)
 
 ## What’s in this repo
 
 ```text
-assets/logo/     Brand marks (square + horizontal)
+assets/brand/    Current banner and R mark
+assets/logo/     Earlier square, horizontal, and wordmark files
 mu-plugins/      WordPress must-use plugins (sanitized, no secrets)
 opml/            Public feed subscription bundle
-docs/            Architecture & RSS distribution notes
+docs/            Architecture and RSS distribution notes
+ABOUT.md         About Us, mini history, and navigation
+BACKLINKS.md     Official publication, social, feed, and policy links
 ```
 
 ### Must-use plugins
@@ -41,23 +106,28 @@ docs/            Architecture & RSS distribution notes
 | File | Purpose |
 |------|---------|
 | `04-exclude-commercial-board-from-gn-feed.php` | Keep commercial board out of GN channels |
+| `35-revold-editorial-type.php` | Editorial type helpers for the public site |
 | `48-revold-restore-wp-robots.php` | Restore core `robots.txt` when another plugin hijacks it |
 | `50-revold-feed-disable-ilj.php` | Disable auto keyword linking on public HTML/feeds |
 | `51-revold-schema-dedupe.php` | One Article/NewsArticle node; date alignment |
 | `55-revold-feed-allow-index.php` | Allow indexing of content feeds for News discovery |
-| `56-revold-websub-hub.php` | WebSub hub `<atom:link>` + publish ping |
+| `56-revold-websub-hub.php` | WebSub hub link and publish ping |
 | `57-revold-iheartrss-badge.php` | Homepage link-back for iHeartRSS listing |
 | `58-revold-gn-discovery-magnet.php` | Google News auto-discovery: site name, favicon, NewsArticle enrich |
-| `59-revold-gn-magnet-hardening.php` | Organization sameAs + homepage news discovery links |
+| `59-revold-gn-magnet-hardening.php` | Organization sameAs and homepage news discovery links |
 
-Copy into `wp-content/mu-plugins/` on a WordPress install that already uses Yoast (or equivalent) for primary SEO.
+Copy into `wp-content/mu-plugins/` on a WordPress install that already uses Yoast, or an equivalent primary SEO plugin.
 
-## Quick subscribe
+## Product notes
 
-- [Feedly](https://feedly.com/i/subscription/feed/https%3A%2F%2Fblog.revold.us%2Ffeed%2F)  
-- [Inoreader](https://www.inoreader.com/feed/https://blog.revold.us/feed/)  
-- [NewsBlur](https://newsblur.com/?url=https%3A%2F%2Fblog.revold.us%2Ffeed%2F)  
-- Listed on [RSSAmp](https://rssamp.com/blog-revold-us-2) · [iHeartRSS OPML](https://iheartrss.com/subscriptions.opml)
+REVOLD Blog is an English-first editorial publication with:
+
+- Category and Google News–oriented RSS/Atom feeds
+- Schema.org Article / NewsArticle hygiene
+- WebSub hub links and publish pings for aggregator updates
+- Feed discoverability for content feeds; comment feeds stay noindex
+- Commercial Board kept out of Google News channels
+- Reciprocal directory link for the iHeartRSS listing
 
 ## Security
 
@@ -65,5 +135,10 @@ See [`SECURITY.md`](SECURITY.md). Report issues to `alert@revold.us`.
 
 ## License
 
-Code in `mu-plugins/` is released under the [MIT License](LICENSE).  
-Brand assets in `assets/logo/` remain © AIR RISE INC / REVOLD — use for attribution and news listing only; do not rebrand as your own product.
+Code in `mu-plugins/` is released under the [MIT License](LICENSE).
+
+Brand assets in `assets/` remain © AIR RISE INC / REVOLD. Use them for attribution and news listing only. Do not rebrand them as your own product.
+
+---
+
+Continue: [About Us](ABOUT.md) · [Backlinks](BACKLINKS.md) · [Architecture](docs/ARCHITECTURE.md) · [RSS distribution](docs/RSS_DISTRIBUTION.md) · [Live blog](https://blog.revold.us/)

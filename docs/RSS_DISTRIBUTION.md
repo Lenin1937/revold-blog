@@ -19,7 +19,10 @@ Feeds:
 
 ## Reader deep-links
 
-- Feedly / Inoreader / NewsBlur — see README.
+- Feedly / Inoreader / NewsBlur — see [README](../README.md).
+- Official publication: https://blog.revold.us/
+- About Us: [ABOUT.md](../ABOUT.md)
+- Official backlinks: [BACKLINKS.md](../BACKLINKS.md)
 
 ## Known limits
 

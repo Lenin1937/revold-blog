@@ -33,6 +33,15 @@ Readers / News aggregators
 | Resource | URL |
 |----------|-----|
 | Homepage | https://blog.revold.us/ |
+| About Us | https://blog.revold.us/about/ |
+| Press Kit | https://blog.revold.us/press-kit/ |
+| Masthead | https://blog.revold.us/masthead/ |
 | RSS | https://blog.revold.us/feed/ |
 | GN feed | https://blog.revold.us/feed/gn/ |
+| llms.txt | https://blog.revold.us/llms.txt |
+| GitHub | https://github.com/Lenin1937/revold-blog |
+| REVOLD Club | https://revold.us/ |
+| Publisher | https://airriseinc.com/ |
 | RSSAmp listing | https://rssamp.com/blog-revold-us-2 |
+
+See also [ABOUT.md](../ABOUT.md) for the publication history and [BACKLINKS.md](../BACKLINKS.md) for the official directory.
