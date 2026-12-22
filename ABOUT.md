@@ -56,6 +56,17 @@ The live About page was last reviewed in August 2026. Official presence is liste
 - Immigration and finance articles are explainers, not personal advice
 - Official channels only, listed below and on the [Press Kit](https://blog.revold.us/press-kit/)
 
+
+## Our goal
+
+Publish technology, AI, finance, and law explainers that a reader can check against named sources. Keep the public archive open, English-first, and free to read.
+
+## Open to everyone
+
+Anyone can read the live articles, RSS feeds, and these About pages without an account. The publication is English-first. Press and corrections go to alert@revold.us.
+
+Accessibility: [ACCESSIBILITY.md](ACCESSIBILITY.md) · [https://lenin1937.github.io/revold-blog/accessibility.html](https://lenin1937.github.io/revold-blog/accessibility.html)
+
 ## Where to go next
 
 | If you want | Go here |

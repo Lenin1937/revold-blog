@@ -30,6 +30,8 @@ GitHub home: [github.com/Lenin1937/revold-blog](https://github.com/Lenin1937/rev
 | Finance | https://blog.revold.us/category/finance/ |
 | Law | https://blog.revold.us/category/us-immigration-project/ |
 
+| Accessibility pages | https://lenin1937.github.io/revold-blog/accessibility.html |
+
 ## Network and publisher
 
 | Destination | URL |
@@ -46,6 +48,9 @@ GitHub home: [github.com/Lenin1937/revold-blog](https://github.com/Lenin1937/rev
 | CORPIUS Pages | https://lenin1937.github.io/corpius/ |
 | REVOLD AI pack | https://github.com/Lenin1937/revold-ai |
 | REVOLD AI Pages | https://lenin1937.github.io/revold-ai/ |
+| REVOLD Legal AI | https://lexis.revold.us/ |
+| Legal AI pack | https://github.com/Lenin1937/revold-legal-ai |
+| Legal AI Pages | https://lenin1937.github.io/revold-legal-ai/ |
 
 ## Social
 

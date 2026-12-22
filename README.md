@@ -132,6 +132,21 @@ REVOLD Blog is an English-first editorial publication with:
 - Commercial Board kept out of Google News channels
 - Reciprocal directory link for the iHeartRSS listing
 
+
+## Who we are
+
+REVOLD Blog is the public publication of the REVOLD project, published by AIR RISE INC. Founded in 2021. Named bylines sit next to About, Masthead, Ethics, and Corrections.
+
+## Our goal
+
+Publish technology, AI, finance, and law explainers that a reader can check against named sources. Keep the public archive open, English-first, and free to read.
+
+## Open to everyone
+
+Anyone can read the live articles, RSS feeds, and these About pages without an account. The publication is English-first. Press and corrections go to alert@revold.us.
+
+Accessibility notes: [docs/accessibility.html](docs/accessibility.html) · [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 ## Security
 
 See [`SECURITY.md`](SECURITY.md). Report issues to `alert@revold.us`.

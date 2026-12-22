@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lenin1937.github.io/revold-blog/sitemap.xml

@@ -19,6 +19,7 @@
     '<li><a href="craft.html">Craft</a></li>' +
     '<li><a href="product.html">Product</a></li>' +
     '<li><a href="honesty.html">Honesty</a></li>' +
+    '<li><a href="accessibility.html">Accessibility</a></li>' +
     "</ul></div>" +
     "<div><h4>Publication</h4><ul>" +
     '<li><a href="https://blog.revold.us/" rel="noopener">Live blog</a></li>' +
