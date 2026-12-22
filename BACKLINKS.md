@@ -37,8 +37,15 @@ GitHub home: [github.com/Lenin1937/revold-blog](https://github.com/Lenin1937/rev
 | REVOLD Club | https://revold.us/ |
 | REVOLD App | https://revold.app/ |
 | AIR RISE INC | https://airriseinc.com/ |
+| CORPIUS | https://corpius.net/ |
 | GitHub | https://github.com/Lenin1937/revold-blog |
 | GitHub Pages | https://lenin1937.github.io/revold-blog/ |
+| AIR RISE INC pack | https://github.com/Lenin1937/airriseinc |
+| AIR RISE INC Pages | https://lenin1937.github.io/airriseinc/ |
+| CORPIUS pack | https://github.com/Lenin1937/corpius |
+| CORPIUS Pages | https://lenin1937.github.io/corpius/ |
+| REVOLD AI pack | https://github.com/Lenin1937/revold-ai |
+| REVOLD AI Pages | https://lenin1937.github.io/revold-ai/ |
 
 ## Social
 

@@ -28,11 +28,16 @@
     "</ul></div>" +
     "<div><h4>Network</h4><ul>" +
     '<li><a href="https://airriseinc.com/" rel="noopener">AIR RISE INC</a></li>' +
-    '<li><a href="https://revold.us/" rel="noopener">REVOLD AI / Club</a></li>' +
+    '<li><a href="https://corpius.net/" rel="noopener">CORPIUS</a></li>' +
+    '<li><a href="https://revold.app/" rel="noopener">REVOLD AI</a></li>' +
+    '<li><a href="https://revold.us/" rel="noopener">REVOLD Club</a></li>' +
     '<li><a href="https://lexis.revold.us/" rel="noopener">REVOLD Legal AI</a></li>' +
     "</ul></div>" +
     "<div><h4>GitHub</h4><ul>" +
     '<li><a href="https://github.com/Lenin1937/revold-blog" rel="noopener">revold-blog</a></li>' +
+    '<li><a href="https://github.com/Lenin1937/airriseinc" rel="noopener">airriseinc</a></li>' +
+    '<li><a href="https://github.com/Lenin1937/corpius" rel="noopener">corpius</a></li>' +
+    '<li><a href="https://github.com/Lenin1937/revold-ai" rel="noopener">revold-ai</a></li>' +
     '<li><a href="https://github.com/Lenin1937/revold-legal-ai" rel="noopener">revold-legal-ai</a></li>' +
     '<li><a href="mailto:alert@revold.us">alert@revold.us</a></li>' +
     "</ul></div>";
