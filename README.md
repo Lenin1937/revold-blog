@@ -10,7 +10,7 @@
 
 **REVOLD Blog** is the public editorial publication of the REVOLD project, published by [AIR RISE INC](https://airriseinc.com/). The live site is [blog.revold.us](https://blog.revold.us/): technology, AI, finance, and law explainers for readers who need sources they can check.
 
-Founded in **2021**. English-first. **177** published articles. Founder and primary author: [Roman Kravchina](https://blog.revold.us/about-this-author/).
+Founded in **2021**. English-first. **180** published articles (as of Dec 2026). Founder and primary author: [Roman Kravchina](https://blog.revold.us/about-this-author/).
 
 This GitHub repository is the public engineering and brand home for that site. It publishes sanitized WordPress must-use plugins, feed distribution notes, official backlinks, and official marks. Credentials, private infrastructure, logs, and anything that could help compromise the live site stay out of this tree.
 

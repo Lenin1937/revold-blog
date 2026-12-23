@@ -30,14 +30,14 @@ RSS directories, WebSub, and OPML still help *other* readers — they are **not*
 - **Evergreen “What is…” guides** → `Explainer` / `Tutorial` / `Analysis` — good for Search, weak as a News magnet if overused in the news sitemap.
 - Do **not** relabel guides as `News` just to force NewsArticle — that fights Google’s quality systems.
 
-## Status (2026-12-16 evening)
+## Status (as of December 16, 2026)
 
-Shipped today:
+In place:
 
 - MU-58 discovery magnet (site name, favicon, NewsArticle enrich)
 - MU-59 org sameAs + homepage news `<link rel="related">`
 - `/gn_sitemap.xml/` and `/feed/gn/` now accept **only `news` + `tracker`** (explainers removed from the News magnet)
-- Published live news:
+- News articles published on that date:
   - [OCC Charter Tracker Delta: Robinhood…](https://blog.revold.us/occ-charter-tracker-delta-robinhood-national-trust-bank-pending/)
   - [After the December FOMC…](https://blog.revold.us/after-december-fomc-january-2027-meeting-dates-fed-calendar/)
 
@@ -52,7 +52,7 @@ Cadence rule remains: keep adding real `news` inside the 48h window.
 5. In Search Console: URL Inspection → Request indexing on the URL + homepage (when branding changes).  
 6. Keep publishing rhythm (Google cites freshness explicitly).
 
-## MU plugins involved
+## MU plugins involved (included in this repository)
 
-- `33` news sitemap window · `37` GN feed quality · `17`/`35`/`51` schema typing  
-- `55` feed allow-index · `56` WebSub · `58` discovery magnet (site name, favicon, NewsArticle enrich, sitemap ping)
+- `35` editorial type · `51` schema dedupe
+- `55` feed allow-index · `56` WebSub · `58` discovery magnet (site name, favicon, NewsArticle enrich, sitemap ping) · `59` organization links and homepage news hints

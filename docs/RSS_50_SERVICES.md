@@ -1,17 +1,17 @@
-# 50 RSS / feed distribution services for blog.revold.us
+# 48 RSS / feed distribution services for blog.revold.us
 
 Feed to submit: `https://blog.revold.us/feed/`  
 Also useful: `https://blog.revold.us/feed/gn/`  
 OPML: `revold-blog-public.opml`  
 Sources checked Dec 2026: rssdirectories.com, BIT list, Doon Digital, prior live submits.
 
-**Already done:** WebSub hub, Pingomatic, Linkters batch, OPML, Feedly/Inoreader/NewsBlur deep-links.
+**Completed (as of Dec 2026):** WebSub hub, Pingomatic, Linkters batch, OPML, Feedly/Inoreader/NewsBlur deep-links.
 
 Priority: **A** = do next · **B** = worth it · **C** = low traffic / optional · **SKIP** = podcast-only or dead-ish for news blogs
 
 | # | Service | URL | Priority | Notes |
 |---|---------|-----|----------|-------|
-| 1 | rss.mobi | https://rss.mobi/submit/ | A | No signup; was 429 — retry |
+| 1 | rss.mobi | https://rss.mobi/submit/ | A | No signup; rate-limited when tried in Dec 2026 |
 | 2 | Atlas Feed | https://atlasfeed.saynete.com/ | A | Modern directory |
 | 3 | Pharion IO | https://pharion.io/ | A | Modern directory |
 | 4 | Scour.ing | https://scour.ing/ | A | Curated active list |
@@ -54,13 +54,11 @@ Priority: **A** = do next · **B** = worth it · **C** = low traffic / optional 
 | 41 | Ping-o-Matic | https://pingomatic.com/ | A | **Done** — re-ping on publish |
 | 42 | WebSub / PubSubHubbub | https://pubsubhubbub.appspot.com/ | A | **Done** + MU-56 hub |
 | 43 | Google Publisher Center | https://publishercenter.google.com/ | A | Branding only (no RSS UI) |
-| 44 | Microsoft Start | https://www.microsoft.com/en-us/microsoft-start | B | Publisher program |
-| 45 | SmartNews | https://www.smartnews.com/ | B | News app partners |
-| 46 | Apple News Publisher | https://developer.apple.com/news-publisher/ | B | Needs Apple account |
-| 47 | Blogflux | https://blogflux.com/ | C | Legacy directory |
-| 48 | Feedster | https://feedster.com/ | C | Legacy; low value |
-| 49 | FindRSS | http://findrss.net/ | C | Legacy; check HTTPS |
-| 50 | RSS Micro | https://rssmicro.com/ | C | Legacy directory |
+| 44 | SmartNews | https://www.smartnews.com/ | B | News app partners |
+| 45 | Apple News Publisher | https://developer.apple.com/news-publisher/ | B | Needs Apple account |
+| 46 | Blogflux | https://blogflux.com/ | C | Legacy directory |
+| 47 | Feedster | https://feedster.com/ | C | Legacy; low value |
+| 48 | FindRSS | http://findrss.net/ | C | Legacy; check HTTPS |
 
 ## Recommended batch order (next 15)
 

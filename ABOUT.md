@@ -15,7 +15,7 @@ This repository is the public GitHub home for that publication: brand assets, fe
 | | |
 |---|---|
 | **Founded** | 2021 |
-| **Articles** | 177 published (catalog stamp on [llms.txt](https://blog.revold.us/llms.txt)) |
+| **Articles** | 180 published, as of Dec 2026 (catalog stamp on [llms.txt](https://blog.revold.us/llms.txt)) |
 | **Language** | English-first |
 | **Publisher** | [AIR RISE INC](https://airriseinc.com/) |
 | **Founder / primary author** | [Roman Kravchina](https://blog.revold.us/about-this-author/) |
@@ -44,7 +44,7 @@ The early public mission was straightforward. Developers, investors, and technol
 
 The publication is operated by AIR RISE INC. The founder and primary author is [Roman Kravchina](https://blog.revold.us/about-this-author/), a machine learning developer, data scientist, and blockchain analyst based in New York. The [Masthead](https://blog.revold.us/masthead/) also lists staff bylines that match real WordPress accounts: Vladimir Melnik and Roman Krawits. Automation accounts are not presented as journalists.
 
-By December 2026 the public catalog listed **177** articles. The same month the public GitHub repository stayed an engineering and brand home: must-use plugins, RSS/WebSub notes, schema hygiene, official backlinks, and the current banner and R mark. Secrets, server configs, and private operations stay out of this tree.
+By December 2026 the public catalog listed **180** articles (as of Dec 2026). The same month the public GitHub repository stayed an engineering and brand home: must-use plugins, RSS/WebSub notes, schema hygiene, official backlinks, and the current banner and R mark. Secrets, server configs, and private operations stay out of this tree.
 
 The live About page was last reviewed in August 2026. Official presence is listed on that page and in [BACKLINKS.md](BACKLINKS.md).
 

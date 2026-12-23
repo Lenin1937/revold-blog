@@ -36,4 +36,4 @@ Feeds:
 
 ## Directory research list
 
-See [`RSS_50_SERVICES.md`](RSS_50_SERVICES.md) for a curated set of up to 50 distribution targets (A/B/C priority).
+See [`RSS_50_SERVICES.md`](RSS_50_SERVICES.md) for a curated set of up to 48 distribution targets (A/B/C priority).
