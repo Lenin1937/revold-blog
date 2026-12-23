@@ -26,13 +26,49 @@ This GitHub repository is the public engineering and brand home for that site. I
 | **OPML** | [`opml/revold-blog-public.opml`](opml/revold-blog-public.opml) |
 | **Publisher** | [AIR RISE INC](https://airriseinc.com/) |
 
-## About Us
+<!-- about:start -->
+## Who we are
 
-REVOLD Blog was founded in **2021** for readers who already build, trade, or ship, and who need well-sourced explainers instead of hype. Articles are written or reviewed against primary sources and reputable references.
+AIR RISE INC is a Staten Island, New York software development and technology consulting company. The live site is [airriseinc.com](https://airriseinc.com/). Related public products include [REVOLD AI](https://revold.app/), [REVOLD Blog](https://blog.revold.us/), [CORPIUS](https://corpius.net/), and [REVOLD Legal AI](https://lexis.revold.us/).
 
-The founder and primary author is [Roman Kravchina](https://blog.revold.us/about-this-author/), a machine learning developer, data scientist, and blockchain analyst based in New York. Named staff bylines are listed on the [Masthead](https://blog.revold.us/masthead/).
+We are a full-cycle team: we take an idea from strategy and design through engineering, launch, and long-term operation. We build for clients, and we build and run our own products, so the same standards are tested on systems we are responsible for every day.
 
-A longer history, desk map, and official-channel list live in [ABOUT.md](ABOUT.md). The full official directory lives in [BACKLINKS.md](BACKLINKS.md).
+## Leadership
+
+**[Roman Kravchina](https://www.linkedin.com/in/roman-kravchina-07291a1b4/)** — CEO, DEV Department.
+
+## Our mission
+
+Turn ideas into products, and products into scalable systems, without compromising quality, clarity, or vision. Across our own projects the aim is practical: put market data, business formation, legal research, and clear explanations within reach of people who have to make real decisions, and state the limits of each tool openly.
+
+## This project: purpose and capabilities
+
+### REVOLD Blog
+
+The public editorial publication of the REVOLD project, founded in 2021. Live: [blog.revold.us](https://blog.revold.us/) · GitHub: [revold-blog](https://github.com/Lenin1937/revold-blog)
+
+**Purpose.** Publish explainers that a reader can check against named sources, open and free to read.
+
+**What it can do**
+
+- **Technology:** applied engineering, self-hosting, and developer tooling.
+- **AI:** local AI, automation, and practical model workflows.
+- **Finance:** markets, banking, crypto, and U.S. economic explainers.
+- **Law:** U.S. immigration process literacy, kept on its own desk.
+- **Editorial standards and feeds:** named bylines, About, Masthead, Ethics, Corrections, Press Kit, and RSS feeds.
+
+**Who it is for.** Readers who build, trade, operate, or need a clear legal-process explainer.
+
+**Limits.** English-first. Articles are information, not personal legal or financial advice.
+
+## How it fits the network
+
+- AIR RISE INC designs, builds, and operates the products.
+- REVOLD AI covers market analytics; CORPIUS covers company formation; REVOLD Legal AI covers legal research; REVOLD Blog explains the subjects behind all three.
+- A [2026 PRWeb release](https://www.prweb.com/releases/corpius-launches-as-an-ai-enabled-business-operations-platform-developed-by-air-rise-inc-and-supported-by-revold-ai-302719482.html) describes CORPIUS as developed by AIR RISE INC and supported by REVOLD AI.
+- [revold.us](https://revold.us/) is the network hub.
+
+<!-- about:end -->
 
 ## What we publish
 
@@ -133,14 +169,6 @@ REVOLD Blog is an English-first editorial publication with:
 - Commercial Board kept out of Google News channels
 - Reciprocal directory link for the iHeartRSS listing
 
-
-## Who we are
-
-REVOLD Blog is the public publication of the REVOLD project, published by AIR RISE INC. Founded in 2021. Named bylines sit next to About, Masthead, Ethics, and Corrections.
-
-## Our goal
-
-Publish technology, AI, finance, and law explainers that a reader can check against named sources. Keep the public archive open, English-first, and free to read.
 
 ## Open to everyone
 

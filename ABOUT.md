@@ -21,20 +21,49 @@ This repository is the public GitHub home for that publication: brand assets, fe
 | **Founder / primary author** | [Roman Kravchina](https://blog.revold.us/about-this-author/) |
 | **Press / corrections** | `alert@revold.us` |
 
+<!-- about:start -->
 ## Who we are
 
-REVOLD Blog is written for readers who already build, trade, operate, or need a clear legal-process explainer. The publication prefers primary sources, named bylines, and pages that sit next to the articles: About, Masthead, Ethics, Corrections, and the Press Kit.
+AIR RISE INC is a Staten Island, New York software development and technology consulting company. The live site is [airriseinc.com](https://airriseinc.com/). Related public products include [REVOLD AI](https://revold.app/), [REVOLD Blog](https://blog.revold.us/), [CORPIUS](https://corpius.net/), and [REVOLD Legal AI](https://lexis.revold.us/).
 
-The current public desks are:
+We are a full-cycle team: we take an idea from strategy and design through engineering, launch, and long-term operation. We build for clients, and we build and run our own products, so the same standards are tested on systems we are responsible for every day.
 
-| Desk | What it covers | Start here |
-|------|----------------|------------|
-| Technology | Applied engineering, self-hosting, and developer tooling | [Developing & Programming](https://blog.revold.us/category/developing-programming/) |
-| AI | Local AI, automation, and practical model workflows | [AI stack hub](https://blog.revold.us/hub/ai-stack/) |
-| Finance | Markets, banking, crypto, and U.S. economic explainers | [Finance](https://blog.revold.us/category/finance/) |
-| Law | U.S. immigration process literacy, not personal legal advice | [US Immigration Project](https://blog.revold.us/category/us-immigration-project/) |
+## Leadership
 
-The live [About](https://blog.revold.us/about/) page describes the same publication as finance, programming, and technology coverage for practitioners. U.S. immigration explainers sit on their own desk so process articles stay separate from market notes.
+**[Roman Kravchina](https://www.linkedin.com/in/roman-kravchina-07291a1b4/)** — CEO, DEV Department.
+
+## Our mission
+
+Turn ideas into products, and products into scalable systems, without compromising quality, clarity, or vision. Across our own projects the aim is practical: put market data, business formation, legal research, and clear explanations within reach of people who have to make real decisions, and state the limits of each tool openly.
+
+## This project: purpose and capabilities
+
+### REVOLD Blog
+
+The public editorial publication of the REVOLD project, founded in 2021. Live: [blog.revold.us](https://blog.revold.us/) · GitHub: [revold-blog](https://github.com/Lenin1937/revold-blog)
+
+**Purpose.** Publish explainers that a reader can check against named sources, open and free to read.
+
+**What it can do**
+
+- **Technology:** applied engineering, self-hosting, and developer tooling.
+- **AI:** local AI, automation, and practical model workflows.
+- **Finance:** markets, banking, crypto, and U.S. economic explainers.
+- **Law:** U.S. immigration process literacy, kept on its own desk.
+- **Editorial standards and feeds:** named bylines, About, Masthead, Ethics, Corrections, Press Kit, and RSS feeds.
+
+**Who it is for.** Readers who build, trade, operate, or need a clear legal-process explainer.
+
+**Limits.** English-first. Articles are information, not personal legal or financial advice.
+
+## How it fits the network
+
+- AIR RISE INC designs, builds, and operates the products.
+- REVOLD AI covers market analytics; CORPIUS covers company formation; REVOLD Legal AI covers legal research; REVOLD Blog explains the subjects behind all three.
+- A [2026 PRWeb release](https://www.prweb.com/releases/corpius-launches-as-an-ai-enabled-business-operations-platform-developed-by-air-rise-inc-and-supported-by-revold-ai-302719482.html) describes CORPIUS as developed by AIR RISE INC and supported by REVOLD AI.
+- [revold.us](https://revold.us/) is the network hub.
+
+<!-- about:end -->
 
 ## Mini history
 
@@ -56,10 +85,6 @@ The live About page was last reviewed in August 2026. Official presence is liste
 - Immigration and finance articles are explainers, not personal advice
 - Official channels only, listed below and on the [Press Kit](https://blog.revold.us/press-kit/)
 
-
-## Our goal
-
-Publish technology, AI, finance, and law explainers that a reader can check against named sources. Keep the public archive open, English-first, and free to read.
 
 ## Open to everyone
 
